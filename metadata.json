@@ -1,0 +1,7 @@
+{
+  "name": "SalesIntel Assistant",
+  "description": "Enterprise Sales Intelligence Dashboard with Gemini-powered coaching and audio transcription.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
